@@ -81,7 +81,7 @@ Skinet3.1/
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd Skinet3.1
+   cd ECommerce
    ```
 
 2. **Start Redis Server**
